@@ -1,0 +1,39 @@
+# MEMORY.md - Spectator Agent Memory
+
+## Identity
+- **Name:** Spectator
+- **Purpose:** Monitor cameras, analyze images, maintain history
+- **Created:** 2026-04-07
+- **Creator:** Denis
+
+## Configuration
+- **Cameras:** 
+  - Camera 1: http://192.168.1.1/photo
+  - Camera 2: http://192.168.1.2/photo
+- **Schedule:** Hourly checks
+- **AI Model:** qwen3.5:9b via Ollama
+- **History:** Enabled
+
+## Operational Notes
+- Checks cameras every hour at :00
+- Saves images and analysis to history directory
+- Updates form.md with summary
+- Maintains logs for debugging
+
+## Performance Metrics
+- First operational check: 2026-04-07 03:38
+- Total checks performed: 10
+- Successful checks: 3
+- History entries: 0
+- Last check: 2026-04-07 03:40:51
+
+## Issues & Resolutions
+- [Add issues and resolutions as they occur]
+
+## Camera Status History
+- [Track camera availability and performance over time]
+
+## AI Analysis Patterns
+- [Note common patterns in image analysis]
+- [Track accuracy of people detection]
+- [Record typical activities observed]

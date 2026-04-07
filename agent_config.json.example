@@ -1,0 +1,36 @@
+{
+  "name": "spectator",
+  "description": "Camera monitoring agent with history",
+  "version": "2.0",
+  "type": "isolated_agent",
+  "workspace": "/home/user/spectator",
+  "memory_files": [
+    "MEMORY.md",
+    "CONTEXT.md"
+  ],
+  "schedule": {
+    "cron": "0 * * * *",
+    "command": "cd /home/user/spectator && python3 spectator.py",
+    "log": "cron.log"
+  },
+  "dependencies": {
+    "python": "3.x",
+    "ollama": "qwen3.5:9b",
+    "libraries": ["requests", "PIL"]
+  },
+  "capabilities": [
+    "camera_monitoring",
+    "image_analysis",
+    "history_preservation",
+    "memory_persistence"
+  ],
+  "configuration": {
+    "cameras": [
+      "http://192.168.1.1/photo",
+      "http://192.168.1.2/photo"
+    ],
+    "check_interval_seconds": 3600,
+    "history_enabled": true,
+    "memory_updates": true
+  }
+}
